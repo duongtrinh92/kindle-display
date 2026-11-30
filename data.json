@@ -83,8 +83,8 @@
   }
  ],
  "weather": {
-  "temp": "--",
-  "desc": "chưa có dữ liệu",
-  "aqi": "--"
+  "temp": "20°C",
+  "desc": "nhiều mây",
+  "aqi": "143 Kém"
  }
 }
