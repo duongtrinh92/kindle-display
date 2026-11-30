@@ -1,5 +1,5 @@
 {
- "updated": "08:05 30/11",
+ "updated": "08:08 30/11",
  "usage": {
   "week_pct": 2,
   "week_label": "Thoải mái",
@@ -11,22 +11,22 @@
  },
  "claude_jobs": [
   {
+   "name": "Theo dõi phòng trống",
+   "state": "ok",
+   "last": "29/11 08:13",
+   "next": "08:08"
+  },
+  {
    "name": "To-do list sáng",
    "state": "ok",
-   "last": "29/11 07:10",
-   "next": "07:07"
+   "last": "07:09",
+   "next": "07:07 mai"
   },
   {
    "name": "Bản tin thị trường cà phê",
    "state": "ok",
    "last": "29/11 08:09",
-   "next": "08:05"
-  },
-  {
-   "name": "Theo dõi phòng trống",
-   "state": "ok",
-   "last": "29/11 08:13",
-   "next": "08:08"
+   "next": "08:05 mai"
   }
  ],
  "sessions": {
@@ -35,26 +35,34 @@
  },
  "unread": [
   {
-   "title": "To-do list ngày 28/11/2026",
+   "title": "To-do list ngày 30/11/2026",
    "from": "Claude · to-do"
   },
   {
-   "title": "[Test] Theo dõi phòng trống",
-   "from": "26/11"
+   "title": "To-do list ngày 28/11/2026",
+   "from": "Claude · to-do"
   },
   {
    "title": "To-do list ngày 26/11/2026",
    "from": "Claude · to-do"
   },
   {
-   "title": "To-do list ngày 23/11/2026",
-   "from": "Claude · to-do"
+   "title": "[Test] Theo dõi phòng trống",
+   "from": "26/11"
   }
  ],
  "tasks": [
   {
    "t": "NEU tuần 3: bài luyện tập + diễn đàn",
    "tag": "Quá hạn"
+  },
+  {
+   "t": "Cười Hà Nội: chốt người nhập số liệu",
+   "tag": "Hôm nay"
+  },
+  {
+   "t": "Kiểm tra hóa đơn điện tử chung cư",
+   "tag": "01/12"
   }
  ],
  "tasks_more": 0,
