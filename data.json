@@ -1,5 +1,5 @@
 {
- "updated": "07:08 30/11",
+ "updated": "08:05 30/11",
  "usage": {
   "week_pct": 2,
   "week_label": "Thoải mái",
@@ -75,8 +75,8 @@
   }
  ],
  "weather": {
-  "temp": "--",
-  "desc": "chưa có dữ liệu",
-  "aqi": "--"
+  "temp": "18°C",
+  "desc": "ít mây",
+  "aqi": "105 Kém"
  }
 }
