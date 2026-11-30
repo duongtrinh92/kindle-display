@@ -83,8 +83,8 @@
   }
  ],
  "weather": {
-  "temp": "18°C",
-  "desc": "ít mây",
-  "aqi": "105 Kém"
+  "temp": "20°C",
+  "desc": "nhiều mây",
+  "aqi": "143 Kém"
  }
 }
