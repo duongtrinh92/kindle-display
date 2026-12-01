@@ -1,5 +1,5 @@
 {
- "updated": "11:08 01/12",
+ "updated": "12:08 01/12",
  "usage": {
   "week_pct": 2,
   "week_label": "Thoải mái",
@@ -11,10 +11,10 @@
  },
  "claude_jobs": [
   {
-   "name": "Theo dõi phòng trống Đội Cấn",
+   "name": "To-do list sáng",
    "state": "ok",
-   "last": "08:14",
-   "next": "mai 08:08"
+   "last": "07:10",
+   "next": "mai 07:07"
   },
   {
    "name": "Bản tin thị trường cà phê",
@@ -23,10 +23,10 @@
    "next": "mai 08:05"
   },
   {
-   "name": "To-do list sáng",
+   "name": "Theo dõi phòng trống Đội Cấn",
    "state": "ok",
-   "last": "07:10",
-   "next": "mai 07:07"
+   "last": "08:14",
+   "next": "mai 08:08"
   }
  ],
  "sessions": {
@@ -55,24 +55,7 @@
    "from": "26/11"
   }
  ],
- "tasks": [
-  {
-   "t": "NEU tuần 3: bài luyện tập + diễn đàn",
-   "tag": "Quá hạn"
-  },
-  {
-   "t": "Chốt người nhập số chiến dịch Hà Nội",
-   "tag": "Quá hạn"
-  },
-  {
-   "t": "Nhắc nhóm báo cáo số liệu chiến dịch",
-   "tag": "Hôm nay"
-  },
-  {
-   "t": "Kiểm tra hóa đơn điện tử Vinhomes",
-   "tag": "Hôm nay"
-  }
- ],
+ "tasks": [],
  "tasks_more": 0,
  "today": [
   {
