@@ -22,40 +22,21 @@ def head(y, title, right=""):
     d.text((M, y), title, font=F("Bold", 30), fill=0)
     if right: rtext(W - M, y + 4, right, F("Regular", 26), 110)
     rule(y + 46, 3); return y + 62
-u = data["usage"]
-from datetime import datetime, timedelta, timezone
-VN = timezone(timedelta(hours=7)); NOW = datetime.now(VN)
-def _t(k):
-    v = u.get(k)
-    return datetime.fromisoformat(v) if v else None
-_wr = _t("week_reset_at")
-if _wr:
-    _start = _wr - timedelta(days=7)
-    u["week_elapsed_pct"] = max(0, min(100, round((NOW - _start) / timedelta(days=7) * 100)))
-    _gap = u["week_elapsed_pct"] - u["week_pct"]
-    u["week_label"] = "Thoải mái" if _gap >= 10 else ("Đúng nhịp" if _gap >= -5 else "Dùng nhanh")
-_sr = _t("session_reset_at")
-SESSION_DONE = bool(_sr and NOW >= _sr)
 d.text((M, 34), "Claude", font=F("Black", 64), fill=0)
 rtext(W - M, 34, f"CẬP NHẬT · {data['updated']}", F("Bold", 28))
 rule(120, 6)
-d.text((M - 4, 118), f"{u['week_pct']:02d}%", font=F("Black", 230), fill=0)
-x2 = 640
-d.text((x2, 160), "TUẦN NÀY", font=F("Black", 40), fill=0)
-d.text((x2, 216), u["week_label"], font=F("Bold", 38), fill=70)
-d.text((x2, 270), u["week_reset"], font=F("Regular", 28), fill=70)
-bar(M, 345, W - 2 * M, 38, u["week_pct"], 3)
-d.text((M, 402), f"số lúc {u['as_of']}" if u.get("as_of") else "", font=F("Bold", 24), fill=0)
-rtext(W - M, 402, f"đã trôi {u['week_elapsed_pct']}% thời gian ▲", F("Regular", 24), 110)
-y = 448; half = (W - 2 * M - 40) // 2
-d.text((M, y), "Phiên 5 giờ", font=F("Bold", 32), fill=0); sp = 0 if SESSION_DONE else u["session_pct"]
-rtext(M + half, y - 4, f"{sp}%", F("Black", 40))
-bar(M, y + 50, half, 24, sp); d.text((M, y + 92), "đã đặt lại, chờ số mới" if SESSION_DONE else u["session_reset"], font=F("Regular", 23), fill=110)
-x3 = M + half + 40
-d.text((x3, y), "Fable", font=F("Bold", 32), fill=0)
-fp = u["fable_pct"]; rtext(x3 + half, y - 4, "--" if fp is None else f"{fp}%", F("Black", 40))
-bar(x3, y + 50, half, 24, fp or 0); d.text((x3, y + 92), u.get("fable_note", "chưa có số liệu Fable") if fp is None else "", font=F("Regular", 23), fill=110)
-y = 584
+wip = data.get("wip", []); wmore = data.get("wip_more", 0)
+d.text((M, 140), "ĐANG LÀM DỞ VỚI CLAUDE", font=F("Black", 40), fill=0)
+rtext(W - M, 150, f"{len(wip) + wmore} việc", F("Regular", 28), 110)
+y = 204
+for i, w_ in enumerate(wip[:5]):
+    d.rounded_rectangle([M, y + 4, M + 44, y + 48], radius=10, fill=0)
+    n = str(i + 1); f = F("Black", 28); d.text((M + 22 - d.textlength(n, font=f) / 2, y + 8), n, font=f, fill=255)
+    d.text((M + 62, y), fit(w_["t"], F("Bold", 32), W - 2 * M - 62), font=F("Bold", 32), fill=0)
+    d.text((M + 62, y + 38), fit("→ " + w_["next"], F("Regular", 24), W - 2 * M - 62), font=F("Regular", 24), fill=80)
+    y += 76
+if wmore or len(wip) > 5: d.text((M + 62, y - 6), f"+ {wmore + max(0, len(wip) - 5)} việc nữa", font=F("Regular", 24), fill=110)
+y = max(y + 40, 584)
 wx = data["weather"]
 d.text((M, y - 4), f"{wx['temp']}", font=F("Black", 66), fill=0)
 tx = M + d.textlength(f"{wx['temp']}", font=F("Black", 66)) + 28

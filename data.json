@@ -1,18 +1,5 @@
 {
  "updated": "15:08 01/12",
- "usage": {
-  "week_pct": 44,
-  "week_label": "",
-  "week_reset": "đặt lại 00:00 Thứ 7",
-  "week_reset_at": "2026-12-05T00:00:00+07:00",
-  "week_elapsed_pct": 0,
-  "session_pct": 28,
-  "session_reset": "đặt lại 16:00",
-  "session_reset_at": "2026-12-01T16:00:00+07:00",
-  "fable_pct": null,
-  "fable_note": "gói Pro: không hiển thị",
-  "as_of": "13:58 01/12"
- },
  "claude_jobs": [
   {
    "name": "To-do list sáng",
@@ -85,5 +72,32 @@
   "temp": "20°C",
   "desc": "nhiều mây",
   "aqi": "143 Kém"
- }
+ },
+ "wip": [
+  {
+   "t": "Hợp đồng thuê – gia hạn",
+   "next": "soạn bản mới trước cuối tháng"
+  },
+  {
+   "t": "Rà soát hợp đồng bảo hiểm",
+   "next": "gửi yêu cầu chỉnh sửa"
+  },
+  {
+   "t": "Claude cho đội ngũ",
+   "next": "chốt tài khoản và quy tắc dùng"
+  },
+  {
+   "t": "Dự án sản phẩm phụ kiện",
+   "next": "duyệt mẫu, làm bản vẽ"
+  },
+  {
+   "t": "Mô hình kinh doanh mới",
+   "next": "lập bảng chi phí, chạy thử 1 điểm"
+  },
+  {
+   "t": "Máy chạy tự động 24/7",
+   "next": "chốt cấu hình, cài đặt"
+  }
+ ],
+ "wip_more": 4
 }
