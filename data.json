@@ -97,7 +97,27 @@
   {
    "t": "Máy chạy tự động 24/7",
    "next": "chốt cấu hình, cài đặt"
+  },
+  {
+   "t": "Kho tài liệu cho Claude",
+   "next": "chọn bộ dữ liệu đưa vào trước"
+  },
+  {
+   "t": "Thư viện sách tham khảo",
+   "next": "chép nốt bản gốc vào Drive"
+  },
+  {
+   "t": "Bộ nhận diện thương hiệu",
+   "next": "chốt bản logo, tách 2 bộ"
+  },
+  {
+   "t": "Chọn ngành kinh doanh thêm",
+   "next": "chọn 2–3 ngành để so sánh"
+  },
+  {
+   "t": "Màn hình Kindle để bàn",
+   "next": "theo dõi tự làm mới, chỉnh bố cục"
   }
  ],
- "wip_more": 4
+ "wip_more": 0
 }

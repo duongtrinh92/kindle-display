@@ -29,14 +29,27 @@ wip = data.get("wip", []); wmore = data.get("wip_more", 0)
 d.text((M, 140), "ĐANG LÀM DỞ VỚI CLAUDE", font=F("Black", 40), fill=0)
 rtext(W - M, 150, f"{len(wip) + wmore} việc", F("Regular", 28), 110)
 y = 204
-for i, w_ in enumerate(wip[:5]):
-    d.rounded_rectangle([M, y + 4, M + 44, y + 48], radius=10, fill=0)
-    n = str(i + 1); f = F("Black", 28); d.text((M + 22 - d.textlength(n, font=f) / 2, y + 8), n, font=f, fill=255)
-    d.text((M + 62, y), fit(w_["t"], F("Bold", 32), W - 2 * M - 62), font=F("Bold", 32), fill=0)
-    d.text((M + 62, y + 38), fit("→ " + w_["next"], F("Regular", 24), W - 2 * M - 62), font=F("Regular", 24), fill=80)
-    y += 76
-if wmore or len(wip) > 5: d.text((M + 62, y - 6), f"+ {wmore + max(0, len(wip) - 5)} việc nữa", font=F("Regular", 24), fill=110)
-y = max(y + 40, 584)
+cols = 1 if len(wip) <= 5 else 2
+if cols == 1:
+    for i, w_ in enumerate(wip):
+        d.rounded_rectangle([M, y + 4, M + 44, y + 48], radius=10, fill=0)
+        n = str(i + 1); f = F("Black", 28); d.text((M + 22 - d.textlength(n, font=f) / 2, y + 8), n, font=f, fill=255)
+        d.text((M + 62, y), fit(w_["t"], F("Bold", 32), W - 2 * M - 62), font=F("Bold", 32), fill=0)
+        d.text((M + 62, y + 38), fit("→ " + w_["next"], F("Regular", 24), W - 2 * M - 62), font=F("Regular", 24), fill=80)
+        y += 76
+else:
+    cw = (W - 2 * M - 30) // 2; rows = min(6, (len(wip) + 1) // 2); shown = wip[:rows * 2]
+    for i, w_ in enumerate(shown):
+        c, r = i // rows, i % rows; x = M + c * (cw + 30); yy = y + r * 62
+        d.rounded_rectangle([x, yy + 3, x + 34, yy + 37], radius=8, fill=0)
+        n = str(i + 1); f = F("Black", 22); d.text((x + 17 - d.textlength(n, font=f) / 2, yy + 7), n, font=f, fill=255)
+        d.text((x + 46, yy), fit(w_["t"], F("Bold", 26), cw - 46), font=F("Bold", 26), fill=0)
+        d.text((x + 46, yy + 32), fit("→ " + w_["next"], F("Regular", 20), cw - 46), font=F("Regular", 20), fill=80)
+    d.line([M + cw + 15, y, M + cw + 15, y + rows * 62 - 8], fill=160, width=2)
+    y += rows * 62 + 4
+extra = wmore + max(0, len(wip) - (5 if cols == 1 else 12))
+if extra: d.text((M, y - 6), f"+ {extra} việc nữa", font=F("Regular", 22), fill=110); y += 22
+y = max(y + 24, 584)
 wx = data["weather"]
 d.text((M, y - 4), f"{wx['temp']}", font=F("Black", 66), fill=0)
 tx = M + d.textlength(f"{wx['temp']}", font=F("Black", 66)) + 28
@@ -63,7 +76,7 @@ for n in un[:3]:
     d.text((M + 42, y + 2), fit(n["title"], F("Medium", 28), 700), font=F("Medium", 28), fill=0)
     rtext(W - M, y + 8, n["from"], F("Regular", 22), 110); y += 44
 y += 10
-y = head(y, "VIỆC CẦN LÀM", f"{len(data['tasks']) + data['tasks_more']} việc")
+if data["tasks"]: y = head(y, "VIỆC CẦN LÀM", f"{len(data['tasks']) + data['tasks_more']} việc")
 for t in data["tasks"][:3]:
     d.rounded_rectangle([M, y + 6, M + 30, y + 36], radius=6, outline=0, width=4)
     d.text((M + 48, y + 4), fit(t["t"], F("Regular", 28), 640), font=F("Regular", 28), fill=0)
@@ -71,7 +84,7 @@ for t in data["tasks"][:3]:
     d.rounded_rectangle([W - M - tw, y + 6, W - M, y + 38], radius=16, fill=0 if hot else 255, outline=0, width=3)
     d.text((W - M - tw + 15, y + 9), t["tag"], font=f, fill=255 if hot else 0); y += 44
 if data["tasks_more"]: d.text((M, y), f"+ {data['tasks_more'] + len(data['tasks']) - 3} việc nữa", font=F("Regular", 24), fill=110); y += 38
-y += 10
+y += 10 if data["tasks"] else 0
 # calendar two columns
 col = (W - 2 * M - 30) // 2
 for i, (title, ev) in enumerate((("HÔM NAY", data["today"]), ("NGÀY MAI", data["tomorrow"]))):
