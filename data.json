@@ -1,13 +1,17 @@
 {
  "updated": "13:09 01/12",
  "usage": {
-  "week_pct": 2,
-  "week_label": "Thoải mái",
-  "week_reset": "đặt lại T4 07:00",
-  "week_elapsed_pct": 100,
-  "session_pct": 10,
-  "session_reset": "đặt lại CN 20:10",
-  "fable_pct": null
+  "week_pct": 44,
+  "week_label": "",
+  "week_reset": "đặt lại 00:00 Thứ 7",
+  "week_reset_at": "2026-12-05T00:00:00+07:00",
+  "week_elapsed_pct": 0,
+  "session_pct": 28,
+  "session_reset": "đặt lại 16:00",
+  "session_reset_at": "2026-12-01T16:00:00+07:00",
+  "fable_pct": null,
+  "fable_note": "gói Pro: không hiển thị",
+  "as_of": "13:58 01/12"
  },
  "claude_jobs": [
   {
