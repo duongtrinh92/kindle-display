@@ -1,23 +1,23 @@
 {
- "updated": "07:08 02/12",
+ "updated": "08:09 02/12",
  "claude_jobs": [
-  {
-   "name": "To-do list sáng",
-   "state": "ok",
-   "last": "01/12 07:10",
-   "next": "07:07"
-  },
-  {
-   "name": "Bản tin thị trường cà phê",
-   "state": "ok",
-   "last": "01/12 08:09",
-   "next": "08:05"
-  },
   {
    "name": "Theo dõi phòng trống Đội Cấn",
    "state": "ok",
    "last": "01/12 08:14",
    "next": "08:08"
+  },
+  {
+   "name": "To-do list sáng",
+   "state": "ok",
+   "last": "07:09",
+   "next": "mai 07:07"
+  },
+  {
+   "name": "Bản tin thị trường cà phê",
+   "state": "ok",
+   "last": "01/12 08:09",
+   "next": "mai 08:05"
   }
  ],
  "sessions": {
@@ -25,6 +25,10 @@
   "waiting": 0
  },
  "unread": [
+  {
+   "title": "To-do list ngày 02/12/2026",
+   "from": "Claude · to-do"
+  },
   {
    "title": "To-do list ngày 01/12/2026",
    "from": "Claude · to-do"
@@ -40,13 +44,18 @@
   {
    "title": "To-do list ngày 26/11/2026",
    "from": "Claude · to-do"
-  },
-  {
-   "title": "[Test] Theo dõi phòng trống",
-   "from": "26/11"
   }
  ],
- "tasks": [],
+ "tasks": [
+  {
+   "t": "Nhắc nhóm Cười HN nhập số chiến dịch",
+   "tag": "Hôm nay"
+  },
+  {
+   "t": "Báo trả nợ ngân hàng",
+   "tag": "05/12"
+  }
+ ],
  "tasks_more": 0,
  "today": [
   {
