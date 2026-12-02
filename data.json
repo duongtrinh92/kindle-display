@@ -1,5 +1,5 @@
 {
- "updated": "09:08 02/12",
+ "updated": "10:08 02/12",
  "claude_jobs": [
   {
    "name": "To-do list sáng",
@@ -26,10 +26,6 @@
  },
  "unread": [
   {
-   "title": "To-do list ngày 02/12/2026",
-   "from": "Claude · to-do"
-  },
-  {
    "title": "To-do list ngày 01/12/2026",
    "from": "Claude · to-do"
   },
@@ -44,6 +40,10 @@
   {
    "title": "To-do list ngày 26/11/2026",
    "from": "Claude · to-do"
+  },
+  {
+   "title": "Theo dõi phòng trống (thử)",
+   "from": "26/11"
   }
  ],
  "tasks": [
